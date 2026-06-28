@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Todo App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+
+        <h1>
+            <i class="fa-solid fa-list-check"></i>
+            Smart Todo
+        </h1>
+
+        <button id="themeBtn" title="Toggle Theme">
+            🌙
+        </button>
+
+    </header>
+
+    <!-- Search -->
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your tasks..."
+        >
+
+    </div>
+
+    <!-- Add Task -->
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="What do you need to do today?"
+        >
+
+        <button id="addBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add
+        </button>
+
+    </div>
+
+    <!-- Statistics -->
+
+    <div class="stats">
+
+        <div class="card">
+
+            <h3>Total</h3>
+
+            <span id="total">0</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Completed</h3>
+
+            <span id="completed">0</span>
+
+        </div>
+
+    </div>
+
+    <!-- Progress -->
+
+    <div class="progress-wrapper">
+
+        <div class="progress-info">
+
+            <span>Progress</span>
+
+            <span id="progressText">0%</span>
+
+        </div>
+
+        <div class="progress-container">
+
+            <div id="progressBar"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Filters -->
+
+    <div class="filters">
+
+        <button
+            class="filter-btn active"
+            data-filter="all">
+
+            All
+
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="active">
+
+            Active
+
+        </button>
+
+        <button
+            class="filter-btn"
+            data-filter="completed">
+
+            Completed
+
+        </button>
+
+    </div>
+
+    <!-- Task List -->
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
